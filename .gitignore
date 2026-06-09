@@ -1,0 +1,17 @@
+# Frontend
+node_modules
+dist
+
+# Backend
+target
+.classpath
+.project
+.settings
+
+# IDE
+.vscode
+.idea
+
+# OS
+.DS_Store
+Thumbs.db
