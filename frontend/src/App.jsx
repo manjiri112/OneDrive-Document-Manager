@@ -124,6 +124,8 @@ return(
     
     <div className="card">
 
+    <h2>Audit Logs</h2>
+
     <AuditScreen />
 
   </div>
