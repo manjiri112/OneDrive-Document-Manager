@@ -33,3 +33,21 @@ npm run dev
 ## Run Backend
 
 mvn spring-boot:run
+
+## Screenshots
+
+### Login Page
+
+![Login](screenshots/loginpage.png)
+
+### Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+### Folder Tree
+
+![Folder Tree](screenshots/foldertree.png)
+
+### Audit Logs
+
+![Audit Logs](screenshots/Auditlogs.png)
